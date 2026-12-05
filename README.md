@@ -6,5 +6,5 @@ reverse engineering · programming
 
 ## 🧰 Languages & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,lua,github,visualstudio" />
+  <img src="https://skillicons.dev/icons?i=cpp,js,lua,github,visualstudio,unity,cs" />
 </p>
