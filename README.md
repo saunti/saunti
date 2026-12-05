@@ -9,6 +9,6 @@ reverse engineering · programming
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.lanyard.rest%2Fv1%2Fusers%2F502833531639037952&query=%24.data.discord_status&label=currently&color=43b581" alt="Discord Presence" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.lanyard.rest%2Fv1%2Fusers%2F502833531639037952&query=%24.data.discord_status&label=currently&color=f04747" alt="Discord Presence" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.lanyard.rest%2Fv1%2Fusers%2F502833531639037952&query=%24.data.spotify.song&label=listening%20to&logo=spotify&logoColor=white&color=1DB954" alt="Spotify" />
 </p>
